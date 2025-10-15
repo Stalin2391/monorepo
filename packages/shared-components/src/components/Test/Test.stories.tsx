@@ -1,13 +1,13 @@
-import type { Meta, StoryObj } from '@storybook/react';
-import Test from './Test';
+import type { Meta, StoryObj } from "@storybook/react";
+import Test from "./Test";
 
 const meta: Meta<typeof Test> = {
-  title: 'Components/Test',
+  title: "Components/Test",
   component: Test,
   parameters: {
-    layout: 'centered',
+    layout: "centered",
   },
-  tags: ['autodocs'],
+  tags: ["autodocs"],
 };
 
 export default meta;

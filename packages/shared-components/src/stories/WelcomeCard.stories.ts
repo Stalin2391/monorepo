@@ -1,21 +1,21 @@
-import type { Meta, StoryObj } from '@storybook/react';
-import { WelcomeCard } from '../components/WelcomeCard';
+import type { Meta, StoryObj } from "@storybook/react";
+import { WelcomeCard } from "../components/WelcomeCard";
 
 const meta: Meta<typeof WelcomeCard> = {
-  title: 'Components/WelcomeCard',
+  title: "Components/WelcomeCard",
   component: WelcomeCard,
   parameters: {
-    layout: 'centered',
+    layout: "centered",
   },
-  tags: ['autodocs'],
+  tags: ["autodocs"],
   argTypes: {
     variant: {
-      control: 'select',
-      options: ['default', 'gradient', 'filled'],
+      control: "select",
+      options: ["default", "gradient", "filled"],
     },
     size: {
-      control: 'select',
-      options: ['sm', 'md', 'lg'],
+      control: "select",
+      options: ["sm", "md", "lg"],
     },
   },
 };
@@ -25,34 +25,35 @@ type Story = StoryObj<typeof meta>;
 
 export const Default: Story = {
   args: {
-    title: 'Welcome to VTX5',
-    subtitle: 'Microfrontend Architecture',
-    description: 'This is a shared component from the VTX5 component library showcasing our design system.',
+    title: "Welcome to VTX5",
+    subtitle: "Microfrontend Architecture",
+    description:
+      "This is a shared component from the VTX5 component library showcasing our design system.",
   },
 };
 
 export const Gradient: Story = {
   args: {
-    title: 'Gradient Style',
-    subtitle: 'Beautiful gradients',
-    description: 'This card uses a gradient background for a modern look.',
-    variant: 'gradient',
+    title: "Gradient Style",
+    subtitle: "Beautiful gradients",
+    description: "This card uses a gradient background for a modern look.",
+    variant: "gradient",
   },
 };
 
 export const Large: Story = {
   args: {
-    title: 'Large Card',
-    subtitle: 'Bigger is better',
-    description: 'This card uses the large size variant.',
-    size: 'lg',
+    title: "Large Card",
+    subtitle: "Bigger is better",
+    description: "This card uses the large size variant.",
+    size: "lg",
   },
 };
 
 export const Small: Story = {
   args: {
-    title: 'Small Card',
-    description: 'Compact version of the welcome card.',
-    size: 'sm',
+    title: "Small Card",
+    description: "Compact version of the welcome card.",
+    size: "sm",
   },
 };

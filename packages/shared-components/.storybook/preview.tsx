@@ -1,8 +1,8 @@
-import type { Preview } from '@storybook/react';
-import { MantineProvider } from '@mantine/core';
-import React from 'react';
+import { MantineProvider } from "@mantine/core";
+import type { Preview } from "@storybook/react";
+import React from "react";
 
-import '@mantine/core/styles.css';
+import "@mantine/core/styles.css";
 
 const preview: Preview = {
   parameters: {
@@ -14,15 +14,15 @@ const preview: Preview = {
     },
     docs: {
       theme: {
-        base: 'light',
-        brandTitle: 'VTX5 Component Library',
+        base: "light",
+        brandTitle: "VTX5 Component Library",
       },
     },
   },
   decorators: [
     (Story) => (
       <MantineProvider>
-        <div style={{ padding: '2rem' }}>
+        <div style={{ padding: "2rem" }}>
           <Story />
         </div>
       </MantineProvider>

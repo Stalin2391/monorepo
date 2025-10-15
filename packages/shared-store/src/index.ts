@@ -1,5 +1,5 @@
-import { create } from 'zustand';
-import { devtools } from 'zustand/middleware';
+import { create } from "zustand";
+import { devtools } from "zustand/middleware";
 
 interface AppState {
   count: number;
@@ -8,11 +8,11 @@ interface AppState {
     name?: string;
     email?: string;
   } | null;
-  theme: 'light' | 'dark' | 'auto';
+  theme: "light" | "dark" | "auto";
   notifications: Array<{
     id: string;
     message: string;
-    type: 'success' | 'error' | 'warning' | 'info';
+    type: "success" | "error" | "warning" | "info";
     timestamp: number;
   }>;
 }
@@ -23,16 +23,16 @@ interface AppActions {
   decrement: () => void;
   reset: () => void;
   setCount: (count: number) => void;
-  
+
   // User actions
-  setUser: (user: AppState['user']) => void;
+  setUser: (user: AppState["user"]) => void;
   clearUser: () => void;
-  
+
   // Theme actions
-  setTheme: (theme: AppState['theme']) => void;
-  
+  setTheme: (theme: AppState["theme"]) => void;
+
   // Notification actions
-  addNotification: (message: string, type: AppState['notifications'][0]['type']) => void;
+  addNotification: (message: string, type: AppState["notifications"][0]["type"]) => void;
   removeNotification: (id: string) => void;
   clearNotifications: () => void;
 }
@@ -45,21 +45,21 @@ export const useAppStore = create<AppStore>()(
       // Initial state
       count: 0,
       user: null,
-      theme: 'auto',
+      theme: "auto",
       notifications: [],
 
       // Counter actions
-      increment: () => set((state) => ({ count: state.count + 1 }), false, 'increment'),
-      decrement: () => set((state) => ({ count: state.count - 1 }), false, 'decrement'),
-      reset: () => set({ count: 0 }, false, 'reset'),
-      setCount: (count) => set({ count }, false, 'setCount'),
+      increment: () => set((state) => ({ count: state.count + 1 }), false, "increment"),
+      decrement: () => set((state) => ({ count: state.count - 1 }), false, "decrement"),
+      reset: () => set({ count: 0 }, false, "reset"),
+      setCount: (count) => set({ count }, false, "setCount"),
 
       // User actions
-      setUser: (user) => set({ user }, false, 'setUser'),
-      clearUser: () => set({ user: null }, false, 'clearUser'),
+      setUser: (user) => set({ user }, false, "setUser"),
+      clearUser: () => set({ user: null }, false, "clearUser"),
 
       // Theme actions
-      setTheme: (theme) => set({ theme }, false, 'setTheme'),
+      setTheme: (theme) => set({ theme }, false, "setTheme"),
 
       // Notification actions
       addNotification: (message, type) => {
@@ -72,19 +72,19 @@ export const useAppStore = create<AppStore>()(
         set(
           (state) => ({ notifications: [...state.notifications, notification] }),
           false,
-          'addNotification'
+          "addNotification"
         );
       },
       removeNotification: (id) =>
         set(
           (state) => ({ notifications: state.notifications.filter((n) => n.id !== id) }),
           false,
-          'removeNotification'
+          "removeNotification"
         ),
-      clearNotifications: () => set({ notifications: [] }, false, 'clearNotifications'),
+      clearNotifications: () => set({ notifications: [] }, false, "clearNotifications"),
     }),
     {
-      name: 'vtx5-store',
+      name: "vtx5-store",
     }
   )
 );

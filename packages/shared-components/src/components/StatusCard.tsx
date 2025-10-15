@@ -1,9 +1,9 @@
-import React from 'react';
-import { Card, Stack, Title, Text, Progress, Badge, Group } from '@mantine/core';
+import { Badge, Card, Group, Progress, Stack, Text, Title } from "@mantine/core";
+import React from "react";
 
 export interface StatusCardProps {
   title: string;
-  status: 'online' | 'offline' | 'loading' | 'error';
+  status: "online" | "offline" | "loading" | "error";
   description?: string;
   value?: number;
   maxValue?: number;
@@ -20,31 +20,31 @@ export function StatusCard({
 }: StatusCardProps) {
   const getStatusColor = () => {
     switch (status) {
-      case 'online':
-        return 'green';
-      case 'offline':
-        return 'gray';
-      case 'loading':
-        return 'blue';
-      case 'error':
-        return 'red';
+      case "online":
+        return "green";
+      case "offline":
+        return "gray";
+      case "loading":
+        return "blue";
+      case "error":
+        return "red";
       default:
-        return 'gray';
+        return "gray";
     }
   };
 
   const getStatusLabel = () => {
     switch (status) {
-      case 'online':
-        return 'Online';
-      case 'offline':
-        return 'Offline';
-      case 'loading':
-        return 'Loading...';
-      case 'error':
-        return 'Error';
+      case "online":
+        return "Online";
+      case "offline":
+        return "Offline";
+      case "loading":
+        return "Loading...";
+      case "error":
+        return "Error";
       default:
-        return 'Unknown';
+        return "Unknown";
     }
   };
 
@@ -57,14 +57,14 @@ export function StatusCard({
             {getStatusLabel()}
           </Badge>
         </Group>
-        
+
         {description && (
           <Text size="sm" c="dimmed">
             {description}
           </Text>
         )}
-        
-        {showProgress && typeof value === 'number' && (
+
+        {showProgress && typeof value === "number" && (
           <div>
             <Group justify="space-between" mb="xs">
               <Text size="sm" fw={500}>
@@ -74,8 +74,8 @@ export function StatusCard({
                 {value}/{maxValue}
               </Text>
             </Group>
-            <Progress 
-              value={(value / maxValue) * 100} 
+            <Progress
+              value={(value / maxValue) * 100}
               color={getStatusColor()}
               size="sm"
               radius="md"

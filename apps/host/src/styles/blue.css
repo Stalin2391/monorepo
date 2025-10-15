@@ -1,0 +1,43 @@
+/* VTX5 Blue Theme */
+[data-theme="blue"] {
+  /* Background colors - blue-tinted */
+  --vtx5-bg-primary: var(--vtx5-blue-50);
+  --vtx5-bg-secondary: var(--vtx5-blue-100);
+  --vtx5-bg-tertiary: var(--vtx5-blue-200);
+  --vtx5-bg-hover: var(--vtx5-blue-100);
+  --vtx5-bg-active: var(--vtx5-blue-200);
+
+  /* Text colors */
+  --vtx5-text-primary: var(--vtx5-blue-900);
+  --vtx5-text-secondary: var(--vtx5-blue-800);
+  --vtx5-text-tertiary: var(--vtx5-blue-600);
+  --vtx5-text-disabled: var(--vtx5-blue-400);
+  --vtx5-text-inverse: var(--vtx5-white);
+
+  /* Border colors */
+  --vtx5-border-primary: var(--vtx5-blue-200);
+  --vtx5-border-secondary: var(--vtx5-blue-300);
+  --vtx5-border-focus: var(--vtx5-blue-600);
+
+  /* Primary brand colors - enhanced blue theme */
+  --vtx5-primary: var(--vtx5-blue-700);
+  --vtx5-primary-hover: var(--vtx5-blue-800);
+  --vtx5-primary-active: var(--vtx5-blue-900);
+  --vtx5-primary-light: var(--vtx5-blue-100);
+  --vtx5-primary-light-hover: var(--vtx5-blue-200);
+
+  /* Component specific */
+  --vtx5-card-bg: var(--vtx5-white);
+  --vtx5-card-border: var(--vtx5-blue-200);
+  --vtx5-input-bg: var(--vtx5-white);
+  --vtx5-input-border: var(--vtx5-blue-300);
+  --vtx5-button-shadow: 0 4px 6px -1px rgb(30 64 175 / 0.1);
+
+  /* Status colors */
+  --vtx5-success: var(--vtx5-success-600);
+  --vtx5-success-bg: var(--vtx5-success-50);
+  --vtx5-error: var(--vtx5-error-600);
+  --vtx5-error-bg: var(--vtx5-error-50);
+  --vtx5-warning: var(--vtx5-warning-600);
+  --vtx5-warning-bg: var(--vtx5-warning-50);
+}

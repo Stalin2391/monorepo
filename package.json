@@ -25,10 +25,7 @@
     "type-check:npm": "npm run type-check --workspaces --if-present",
     "test": "pnpm --recursive --if-present run test"
   },
-  "workspaces": [
-    "apps/*",
-    "packages/*"
-  ],
+  "workspaces": ["apps/*", "packages/*"],
   "devDependencies": {
     "@biomejs/biome": "^1.9.3",
     "@commitlint/cli": "^19.5.0",
@@ -62,11 +59,7 @@
   },
   "packageManager": "pnpm@9.12.0",
   "lint-staged": {
-    "*.{js,jsx,ts,tsx}": [
-      "biome check --write --no-errors-on-unmatched"
-    ],
-    "*.{css,scss,less}": [
-      "stylelint --fix"
-    ]
+    "*.{js,jsx,ts,tsx}": ["biome check --write --no-errors-on-unmatched"],
+    "*.{css,scss,less}": ["stylelint --fix"]
   }
 }

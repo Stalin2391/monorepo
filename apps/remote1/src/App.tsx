@@ -1,8 +1,8 @@
-import React from 'react';
-import { Stack, Title, Text, Card, Group } from '@mantine/core';
-import { useAppStore } from '@vtx5/shared-store';
-import { WelcomeCard } from '@vtx5/shared-components';
-import RemoteButton from './components/RemoteButton';
+import { Card, Group, Stack, Text, Title } from "@mantine/core";
+import { WelcomeCard } from "@vtx5/shared-components";
+import { useAppStore } from "@vtx5/shared-store";
+import React from "react";
+import RemoteButton from "./components/RemoteButton";
 
 export default function App() {
   const { count } = useAppStore();
@@ -10,30 +10,28 @@ export default function App() {
   return (
     <Stack gap="md">
       <WelcomeCard title="Remote 1 Application" />
-      
+
       <Card>
         <Stack>
           <Title order={3}>Remote Features</Title>
           <Text>
-            This is a remote microfrontend application. It shares state with the host
-            application using Zustand.
+            This is a remote microfrontend application. It shares state with the host application
+            using Zustand.
           </Text>
           <Text size="sm" c="dimmed">
             Current shared count: {count}
           </Text>
-          
+
           <Group>
             <RemoteButton />
           </Group>
         </Stack>
       </Card>
-      
+
       <Card>
         <Stack>
           <Title order={4}>About Remote 1</Title>
-          <Text size="sm">
-            This remote application demonstrates:
-          </Text>
+          <Text size="sm">This remote application demonstrates:</Text>
           <ul>
             <li>Module Federation 2.0 with RSBuild</li>
             <li>Shared state management with Zustand</li>

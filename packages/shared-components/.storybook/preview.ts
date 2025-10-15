@@ -1,12 +1,12 @@
-import type { Preview } from '@storybook/react';
-import { MantineProvider } from '@mantine/core';
-import React from 'react';
-import '@mantine/core/styles.css';
-import '@mantine/notifications/styles.css';
+import { MantineProvider } from "@mantine/core";
+import type { Preview } from "@storybook/react";
+import React from "react";
+import "@mantine/core/styles.css";
+import "@mantine/notifications/styles.css";
 
 const preview: Preview = {
   parameters: {
-    actions: { argTypesRegex: '^on[A-Z].*' },
+    actions: { argTypesRegex: "^on[A-Z].*" },
     controls: {
       matchers: {
         color: /(background|color)$/i,
@@ -17,28 +17,29 @@ const preview: Preview = {
       toc: true,
     },
     backgrounds: {
-      default: 'light',
+      default: "light",
       values: [
         {
-          name: 'light',
-          value: '#ffffff',
+          name: "light",
+          value: "#ffffff",
         },
         {
-          name: 'dark',
-          value: '#1a1b1e',
+          name: "dark",
+          value: "#1a1b1e",
         },
       ],
     },
-    layout: 'centered',
+    layout: "centered",
   },
   decorators: [
-    (Story: any) => React.createElement(
-      MantineProvider,
-      { defaultColorScheme: 'auto' },
-      React.createElement('div', { style: { padding: '1rem' } }, React.createElement(Story))
-    ),
+    (Story: () => React.ReactElement) =>
+      React.createElement(
+        MantineProvider,
+        { defaultColorScheme: "auto" },
+        React.createElement("div", { style: { padding: "1rem" } }, React.createElement(Story))
+      ),
   ],
-  tags: ['autodocs'],
+  tags: ["autodocs"],
 };
 
 export default preview;

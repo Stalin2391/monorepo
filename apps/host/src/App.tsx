@@ -1,23 +1,26 @@
-import React, { Suspense } from 'react';
-import { Routes, Route, Link } from 'react-router-dom';
 import {
   AppShell,
-  Title,
-  Group,
   Button,
+  Container,
+  Group,
+  LoadingOverlay,
   Stack,
   Text,
-  Container,
-  LoadingOverlay,
-} from '@mantine/core';
-import { useAppStore } from '@vtx5/shared-store';
-import { WelcomeCard } from '@vtx5/shared-components';
+  Title,
+} from "@mantine/core";
+import { WelcomeCard } from "@vtx5/shared-components";
+import { useAppStore } from "@vtx5/shared-store";
+import React, { Suspense } from "react";
+import { Link, Route, Routes } from "react-router-dom";
+import { ThemeSwitcher } from "./components/ThemeSwitcher";
+import { CSSThemeDemo } from "./pages/CSSThemeDemo";
+import { ThemeDemo } from "./pages/ThemeDemo";
 
 // Lazy load the remote module
 const Remote1Component = React.lazy(() =>
-  import('remote1/App').catch(() => ({
+  import("remote1/App").catch(() => ({
     default: () => (
-      <div style={{ padding: '2rem', textAlign: 'center' }}>
+      <div style={{ padding: "2rem", textAlign: "center" }}>
         <Text c="dimmed">Remote 1 is not available</Text>
       </div>
     ),
@@ -28,25 +31,24 @@ export default function App() {
   const { count, increment, decrement, reset } = useAppStore();
 
   return (
-    <AppShell
-      header={{ height: 60 }}
-      navbar={{ width: 300, breakpoint: 'sm' }}
-      padding="md"
-    >
+    <AppShell header={{ height: 60 }} navbar={{ width: 300, breakpoint: "sm" }} padding="md">
       <AppShell.Header>
         <Group h="100%" px="md" justify="space-between">
           <Title order={3}>VTX5 Host Application</Title>
           <Group>
-            <Text size="sm">Count: {count}</Text>
-            <Button size="xs" onClick={increment}>
-              +
-            </Button>
-            <Button size="xs" onClick={decrement}>
-              -
-            </Button>
-            <Button size="xs" onClick={reset} variant="outline">
-              Reset
-            </Button>
+            <Group>
+              <Text size="sm">Count: {count}</Text>
+              <Button size="xs" onClick={increment}>
+                +
+              </Button>
+              <Button size="xs" onClick={decrement}>
+                -
+              </Button>
+              <Button size="xs" onClick={reset} variant="outline">
+                Reset
+              </Button>
+            </Group>
+            <ThemeSwitcher />
           </Group>
         </Group>
       </AppShell.Header>
@@ -56,6 +58,12 @@ export default function App() {
           <Title order={4}>Navigation</Title>
           <Button component={Link} to="/" variant="subtle" justify="flex-start">
             Home
+          </Button>
+          <Button component={Link} to="/themes" variant="subtle" justify="flex-start">
+            Mantine Theme Demo
+          </Button>
+          <Button component={Link} to="/css-themes" variant="subtle" justify="flex-start">
+            CSS Variables Demo
           </Button>
           <Button component={Link} to="/remote1" variant="subtle" justify="flex-start">
             Remote 1
@@ -72,12 +80,14 @@ export default function App() {
                 <Stack>
                   <WelcomeCard title="Welcome to VTX5 Host" />
                   <Text>
-                    This is the host application in a microfrontend architecture using
-                    RSBuild and Module Federation 2.0.
+                    This is the host application in a microfrontend architecture using RSBuild and
+                    Module Federation 2.0.
                   </Text>
                 </Stack>
               }
             />
+            <Route path="/themes" element={<ThemeDemo />} />
+            <Route path="/css-themes" element={<CSSThemeDemo />} />
             <Route
               path="/remote1/*"
               element={
