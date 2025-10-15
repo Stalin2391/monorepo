@@ -1,0 +1,35 @@
+import { create } from 'zustand';
+import { devtools } from 'zustand/middleware';
+
+interface {{pascalCase name}}State {
+  // Define your state properties here
+  items: any[];
+  loading: boolean;
+}
+
+interface {{pascalCase name}}Actions {
+  // Define your actions here
+  setItems: (items: any[]) => void;
+  setLoading: (loading: boolean) => void;
+  reset: () => void;
+}
+
+const initial{{pascalCase name}}State: {{pascalCase name}}State = {
+  items: [],
+  loading: false,
+};
+
+export const use{{pascalCase name}}Store = create<{{pascalCase name}}State & {{pascalCase name}}Actions>()(
+  devtools(
+    (set) => ({
+      ...initial{{pascalCase name}}State,
+      
+      setItems: (items) => set({ items }),
+      setLoading: (loading) => set({ loading }),
+      reset: () => set(initial{{pascalCase name}}State),
+    }),
+    {
+      name: '{{camelCase name}}-store',
+    }
+  )
+);

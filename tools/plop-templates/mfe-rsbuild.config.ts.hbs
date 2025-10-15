@@ -1,0 +1,70 @@
+import { defineConfig } from '@rsbuild/core';
+import { pluginReact } from '@rsbuild/plugin-react';
+import { pluginTypeCheck } from '@rsbuild/plugin-type-check';
+import { pluginModuleFederation } from '@module-federation/rsbuild-plugin';
+
+export default defineConfig({
+  plugins: [
+    pluginReact(),
+    pluginTypeCheck(),
+    pluginModuleFederation({
+      options: {
+        name: '{{kebabCase name}}',
+        filename: 'remoteEntry.js',
+        exposes: {
+          './App': './src/App.tsx',
+        },
+        shared: {
+          react: {
+            singleton: true,
+            requiredVersion: '^18.3.1',
+          },
+          'react-dom': {
+            singleton: true,
+            requiredVersion: '^18.3.1',
+          },
+          '@mantine/core': {
+            singleton: true,
+            requiredVersion: '^7.11.0',
+          },
+          '@mantine/hooks': {
+            singleton: true,
+            requiredVersion: '^7.11.0',
+          },
+          zustand: {
+            singleton: true,
+            requiredVersion: '^4.5.2',
+          },
+        },
+      },
+    }),
+  ],
+  server: {
+    port: {{port}},
+    host: 'localhost',
+  },
+  html: {
+    template: './public/index.html',
+    title: 'VTX5 {{pascalCase name}} Application',
+  },
+  source: {
+    entry: {
+      index: './src/index.tsx',
+    },
+  },
+  output: {
+    assetPrefix: 'http://localhost:{{port}}/',
+    cleanDistPath: true,
+  },
+  tools: {
+    rspack: (config: any) => {
+      config.resolve = config.resolve || {};
+      config.resolve.alias = {
+        ...config.resolve.alias,
+        '@': './src',
+        '@shared': '../../packages',
+      };
+      return config;
+    },
+  },
+});

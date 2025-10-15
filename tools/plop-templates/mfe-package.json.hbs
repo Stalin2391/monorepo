@@ -1,0 +1,37 @@
+{
+  "name": "@vtx5/{{kebabCase name}}",
+  "version": "1.0.0",
+  "description": "{{description}}",
+  "private": true,
+  "scripts": {
+    "dev": "rsbuild dev",
+    "build": "rsbuild build",
+    "preview": "rsbuild preview",
+    "type-check": "tsc --noEmit",
+    "test": "echo \"No tests yet\"",
+    "clean": "rimraf dist .rsbuild"
+  },
+  "dependencies": {
+    "@mantine/core": "^7.11.0",
+    "@mantine/hooks": "^7.11.0",
+    "@mantine/notifications": "^7.11.0",
+    "@vtx5/shared-components": "workspace:*",
+    "@vtx5/shared-store": "workspace:*",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    {{#if (includes features 'routing')}}
+    "react-router-dom": "^6.23.1",
+    {{/if}}
+    "zustand": "^4.5.2"
+  },
+  "devDependencies": {
+    "@rsbuild/core": "^1.0.1",
+    "@rsbuild/plugin-react": "^1.0.1",
+    "@rsbuild/plugin-type-check": "^1.0.1",
+    "@module-federation/rsbuild-plugin": "^0.20.0",
+    "@types/react": "^18.2.79",
+    "@types/react-dom": "^18.2.25",
+    "rimraf": "^5.0.7",
+    "typescript": "^5.4.5"
+  }
+}

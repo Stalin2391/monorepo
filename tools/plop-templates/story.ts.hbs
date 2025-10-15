@@ -1,0 +1,55 @@
+import type { Meta, StoryObj } from '@storybook/react';
+import { {{pascalCase name}} } from '../components/{{pascalCase name}}';
+
+const meta: Meta<typeof {{pascalCase name}}> = {
+  title: 'Components/{{pascalCase name}}',
+  component: {{pascalCase name}},
+  parameters: {
+    layout: 'centered',
+  },
+  tags: ['autodocs'],
+  argTypes: {
+    {{#if (eq componentType 'Button')}}
+    variant: {
+      control: 'select',
+      options: ['primary', 'secondary'],
+    },
+    {{/if}}
+  },
+};
+
+export default meta;
+type Story = StoryObj<typeof meta>;
+
+export const Default: Story = {
+  args: {
+    {{#if (eq componentType 'Card')}}
+    title: '{{pascalCase name}} Example',
+    description: 'This is an example of the {{pascalCase name}} component.',
+    {{else if (eq componentType 'Button')}}
+    children: '{{pascalCase name}} Button',
+    {{else if (eq componentType 'Form')}}
+    // Add form props here
+    {{else}}
+    children: '{{pascalCase name}} Content',
+    {{/if}}
+  },
+};
+
+{{#if (eq componentType 'Button')}}
+export const Secondary: Story = {
+  args: {
+    children: 'Secondary Button',
+    variant: 'secondary',
+  },
+};
+{{/if}}
+
+{{#if (eq componentType 'Card')}}
+export const CustomContent: Story = {
+  args: {
+    title: 'Custom {{pascalCase name}}',
+    description: 'This shows a custom version of the {{pascalCase name}} component.',
+  },
+};
+{{/if}}

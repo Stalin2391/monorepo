@@ -1,0 +1,72 @@
+{
+  "name": "vtx5-monorepo",
+  "version": "1.0.0",
+  "description": "Microfrontend monorepo with RSBuild, Biome, Mantine, and more",
+  "private": true,
+  "scripts": {
+    "setup": "node tools/setup.mjs",
+    "build": "pnpm --recursive --if-present run build",
+    "dev": "pnpm --recursive --if-present run dev",
+    "build:npm": "npm run build --workspaces --if-present",
+    "dev:npm": "npm run dev --workspaces --if-present",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "format": "biome format --write .",
+    "stylelint": "stylelint '**/*.{css,scss,less}' --config .stylelintrc.json",
+    "stylelint:fix": "stylelint '**/*.{css,scss,less}' --config .stylelintrc.json --fix",
+    "storybook": "pnpm --filter shared-components run storybook",
+    "storybook:npm": "npm run storybook --workspace=packages/shared-components",
+    "build-storybook": "pnpm --filter shared-components run build-storybook",
+    "plop": "plop --plopfile plopfile.js",
+    "prepare": "husky install",
+    "validate": "node tools/validate.mjs",
+    "validate:full": "pnpm run lint && pnpm run stylelint && pnpm run type-check && pnpm run test",
+    "type-check": "pnpm --recursive --if-present run type-check",
+    "type-check:npm": "npm run type-check --workspaces --if-present",
+    "test": "pnpm --recursive --if-present run test"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.3",
+    "@commitlint/cli": "^19.5.0",
+    "@commitlint/config-conventional": "^19.5.0",
+    "@rsbuild/core": "^1.0.14",
+    "@rsbuild/plugin-react": "^1.0.3",
+    "@rsbuild/plugin-type-check": "^1.0.2",
+    "@module-federation/rsbuild-plugin": "^0.20.0",
+    "@types/react": "^18.3.5",
+    "@types/react-dom": "^18.3.0",
+    "husky": "^9.1.6",
+    "lint-staged": "^15.2.10",
+    "plop": "^4.0.1",
+    "stylelint": "^16.9.0",
+    "stylelint-config-standard": "^36.0.1",
+    "stylelint-config-standard-scss": "^13.1.0",
+    "typescript": "^5.5.4"
+  },
+  "dependencies": {
+    "@mantine/core": "^7.12.2",
+    "@mantine/hooks": "^7.12.2",
+    "@mantine/notifications": "^7.12.2",
+    "@mantine/spotlight": "^7.12.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "zustand": "^4.5.5"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "packageManager": "pnpm@9.12.0",
+  "lint-staged": {
+    "*.{js,jsx,ts,tsx}": [
+      "biome check --write --no-errors-on-unmatched"
+    ],
+    "*.{css,scss,less}": [
+      "stylelint --fix"
+    ]
+  }
+}

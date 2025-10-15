@@ -1,0 +1,67 @@
+import { defineConfig } from '@rsbuild/core';
+import { pluginReact } from '@rsbuild/plugin-react';
+import { pluginTypeCheck } from '@rsbuild/plugin-type-check';
+import { pluginModuleFederation } from '@module-federation/rsbuild-plugin';
+
+export default defineConfig({
+  plugins: [
+    pluginReact(),
+    pluginTypeCheck(),
+    pluginModuleFederation({
+      name: 'host',
+      remotes: {
+        remote1: 'remote1@http://localhost:3002/remoteEntry.js',
+      },
+      shared: {
+        react: {
+          singleton: true,
+          eager: true,
+        },
+        'react-dom': {
+          singleton: true,
+          eager: true,
+        },
+        '@mantine/core': {
+          singleton: true,
+          eager: true,
+        },
+        '@mantine/hooks': {
+          singleton: true,
+          eager: true,
+        },
+        zustand: {
+          singleton: true,
+          eager: true,
+        },
+      },
+    }),
+  ],
+  server: {
+    port: 3001,
+    host: 'localhost',
+  },
+  html: {
+    template: './public/index.html',
+    title: 'VTX5 Host Application',
+  },
+  source: {
+    entry: {
+      index: './src/bootstrap.tsx',
+    },
+  },
+  output: {
+    assetPrefix: 'http://localhost:3001/',
+    cleanDistPath: true,
+  },
+  tools: {
+    rspack: (config: any) => {
+      config.resolve = config.resolve || {};
+      config.resolve.alias = {
+        ...config.resolve.alias,
+        '@': './src',
+        '@shared': '../../packages',
+      };
+      return config;
+    },
+  },
+});
