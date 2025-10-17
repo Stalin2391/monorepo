@@ -1,4 +1,4 @@
-# VTX5 Monorepo Project Guide
+# CoreHub Monorepo Project Guide
 
 ## Table of Contents
 1. [Project Overview](#project-overview)
@@ -45,7 +45,7 @@ It contains:
 
 ### 1. Initialize the Monorepo
 ```bash
-mkdir vtx5-new && cd vtx5-new
+mkdir corehub-new && cd corehub-new
 pnpm init -y
 ```
 
@@ -91,8 +91,8 @@ pnpm add -w @biomejs/biome plop husky lint-staged commitlint
 
 ### 10. Build Shared Packages
 ```bash
-pnpm --filter @vtx5/shared-store run build
-pnpm --filter @vtx5/shared-components run build
+pnpm --filter @corehub/shared-store run build
+pnpm --filter @corehub/shared-components run build
 ```
 
 ---

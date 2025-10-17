@@ -1,6 +1,6 @@
+import { useAppStore } from "@corehub/shared-store";
 import { Button } from "@mantine/core";
 import { notifications } from "@mantine/notifications";
-import { useAppStore } from "@vtx5/shared-store";
 import React from "react";
 
 export default function RemoteButton() {

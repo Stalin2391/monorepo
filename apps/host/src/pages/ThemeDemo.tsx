@@ -67,10 +67,10 @@ export function ThemeDemo() {
       <Stack gap="xl">
         <Group justify="space-between" align="center">
           <div>
-            <Title order={1}>VTX5 Theme System Demo</Title>
+            <Title order={1}>CoreHub Theme System Demo</Title>
             <Text c="dimmed" mt="sm">
-              Experience the power of our customizable theme system with light, dark, and VTX5 Blue
-              variants.
+              Experience the power of our customizable theme system with light, dark, and CoreHub
+              Blue variants.
             </Text>
           </div>
           <Paper p="md" withBorder>
@@ -125,7 +125,7 @@ export function ThemeDemo() {
                 </Title>
                 <Text size="sm" c="dimmed">
                   Clean, bright interface perfect for daytime work. Features high contrast and
-                  excellent readability with the VTX5 blue accent color.
+                  excellent readability with the CoreHub blue accent color.
                 </Text>
               </div>
               <div>
@@ -134,16 +134,16 @@ export function ThemeDemo() {
                 </Title>
                 <Text size="sm" c="dimmed">
                   Easy on the eyes for low-light environments. Reduces eye strain during extended
-                  use while maintaining the VTX5 brand identity.
+                  use while maintaining the CoreHub brand identity.
                 </Text>
               </div>
               <div>
                 <Title order={5} mb="xs">
-                  💙 VTX5 Blue Theme
+                  💙 CoreHub Blue Theme
                 </Title>
                 <Text size="sm" c="dimmed">
-                  Brand-focused theme highlighting the signature VTX5 blue throughout the interface.
-                  Perfect for brand-conscious presentations.
+                  Brand-focused theme highlighting the signature CoreHub blue throughout the
+                  interface. Perfect for brand-conscious presentations.
                 </Text>
               </div>
               <div>

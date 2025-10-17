@@ -1,4 +1,4 @@
-# VTX5 Monorepo
+# CoreHub Monorepo
 
 A modern microfrontend monorepo built with RSBuild, Module Federation 2.0, and a comprehensive development toolkit.
 
@@ -16,7 +16,7 @@ A modern microfrontend monorepo built with RSBuild, Module Federation 2.0, and a
 ## 📁 Project Structure
 
 ```
-vtx5-new/
+corehub-new/
 ├── apps/
 │   ├── host/              # Main host application
 │   └── remote1/           # Remote microfrontend
@@ -60,7 +60,7 @@ vtx5-new/
 1. **Clone and install dependencies:**
    ```bash
    git clone <repository-url>
-   cd vtx5-new
+   cd corehub-new
    pnpm run setup
    ```
 
@@ -151,13 +151,13 @@ Key dependencies are shared between microfrontends:
 ### State Management
 
 - **Zustand** for global state management
-- Shared store package (`@vtx5/shared-store`)
+- Shared store package (`@corehub/shared-store`)
 - Optimized selectors for performance
 
 ### Component Library
 
 - **Mantine UI** as the base component library
-- Custom shared components (`@vtx5/shared-components`)
+- Custom shared components (`@corehub/shared-components`)
 - Storybook for component documentation and testing
 
 ## 🔧 Development Workflow

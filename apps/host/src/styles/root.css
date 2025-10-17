@@ -1,98 +1,98 @@
 /* Root CSS - Common colors and base variables */
 :root {
   /* Common colors that don't change between themes */
-  --vtx5-white: #fff;
-  --vtx5-black: #000;
+  --corehub-white: #fff;
+  --corehub-black: #000;
 
-  /* VTX5 Brand Colors */
-  --vtx5-blue-50: #eff6ff;
-  --vtx5-blue-100: #dbeafe;
-  --vtx5-blue-200: #bfdbfe;
-  --vtx5-blue-300: #93c5fd;
-  --vtx5-blue-400: #60a5fa;
-  --vtx5-blue-500: #3b82f6;
-  --vtx5-blue-600: #1e40af;
-  --vtx5-blue-700: #1d4ed8;
-  --vtx5-blue-800: #1e3a8a;
-  --vtx5-blue-900: #1e40af;
+  /* CoreHub Brand Colors */
+  --corehub-blue-50: #eff6ff;
+  --corehub-blue-100: #dbeafe;
+  --corehub-blue-200: #bfdbfe;
+  --corehub-blue-300: #93c5fd;
+  --corehub-blue-400: #60a5fa;
+  --corehub-blue-500: #3b82f6;
+  --corehub-blue-600: #1e40af;
+  --corehub-blue-700: #1d4ed8;
+  --corehub-blue-800: #1e3a8a;
+  --corehub-blue-900: #1e40af;
 
   /* Gray scale */
-  --vtx5-gray-50: #f9fafb;
-  --vtx5-gray-100: #f3f4f6;
-  --vtx5-gray-200: #e5e7eb;
-  --vtx5-gray-300: #d1d5db;
-  --vtx5-gray-400: #9ca3af;
-  --vtx5-gray-500: #6b7280;
-  --vtx5-gray-600: #4b5563;
-  --vtx5-gray-700: #374151;
-  --vtx5-gray-800: #1f2937;
-  --vtx5-gray-900: #111827;
+  --corehub-gray-50: #f9fafb;
+  --corehub-gray-100: #f3f4f6;
+  --corehub-gray-200: #e5e7eb;
+  --corehub-gray-300: #d1d5db;
+  --corehub-gray-400: #9ca3af;
+  --corehub-gray-500: #6b7280;
+  --corehub-gray-600: #4b5563;
+  --corehub-gray-700: #374151;
+  --corehub-gray-800: #1f2937;
+  --corehub-gray-900: #111827;
 
   /* Success colors */
-  --vtx5-success-50: #f0fdf4;
-  --vtx5-success-100: #dcfce7;
-  --vtx5-success-200: #bbf7d0;
-  --vtx5-success-300: #86efac;
-  --vtx5-success-400: #4ade80;
-  --vtx5-success-500: #22c55e;
-  --vtx5-success-600: #16a34a;
-  --vtx5-success-700: #15803d;
-  --vtx5-success-800: #166534;
-  --vtx5-success-900: #14532d;
+  --corehub-success-50: #f0fdf4;
+  --corehub-success-100: #dcfce7;
+  --corehub-success-200: #bbf7d0;
+  --corehub-success-300: #86efac;
+  --corehub-success-400: #4ade80;
+  --corehub-success-500: #22c55e;
+  --corehub-success-600: #16a34a;
+  --corehub-success-700: #15803d;
+  --corehub-success-800: #166534;
+  --corehub-success-900: #14532d;
 
   /* Error colors */
-  --vtx5-error-50: #fef2f2;
-  --vtx5-error-100: #fee2e2;
-  --vtx5-error-200: #fecaca;
-  --vtx5-error-300: #fca5a5;
-  --vtx5-error-400: #f87171;
-  --vtx5-error-500: #ef4444;
-  --vtx5-error-600: #dc2626;
-  --vtx5-error-700: #b91c1c;
-  --vtx5-error-800: #991b1b;
-  --vtx5-error-900: #7f1d1d;
+  --corehub-error-50: #fef2f2;
+  --corehub-error-100: #fee2e2;
+  --corehub-error-200: #fecaca;
+  --corehub-error-300: #fca5a5;
+  --corehub-error-400: #f87171;
+  --corehub-error-500: #ef4444;
+  --corehub-error-600: #dc2626;
+  --corehub-error-700: #b91c1c;
+  --corehub-error-800: #991b1b;
+  --corehub-error-900: #7f1d1d;
 
   /* Warning colors */
-  --vtx5-warning-50: #fffbeb;
-  --vtx5-warning-100: #fef3c7;
-  --vtx5-warning-200: #fde68a;
-  --vtx5-warning-300: #fcd34d;
-  --vtx5-warning-400: #fbbf24;
-  --vtx5-warning-500: #f59e0b;
-  --vtx5-warning-600: #d97706;
-  --vtx5-warning-700: #b45309;
-  --vtx5-warning-800: #92400e;
-  --vtx5-warning-900: #78350f;
+  --corehub-warning-50: #fffbeb;
+  --corehub-warning-100: #fef3c7;
+  --corehub-warning-200: #fde68a;
+  --corehub-warning-300: #fcd34d;
+  --corehub-warning-400: #fbbf24;
+  --corehub-warning-500: #f59e0b;
+  --corehub-warning-600: #d97706;
+  --corehub-warning-700: #b45309;
+  --corehub-warning-800: #92400e;
+  --corehub-warning-900: #78350f;
 
   /* Typography */
-  --vtx5-font-family: -apple-system, blinkmacsystemfont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu",
+  --corehub-font-family: -apple-system, blinkmacsystemfont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu",
     "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
-  --vtx5-font-mono: "SFMono-Regular", consolas, "Liberation Mono", menlo, courier, monospace;
+  --corehub-font-mono: "SFMono-Regular", consolas, "Liberation Mono", menlo, courier, monospace;
 
   /* Spacing */
-  --vtx5-spacing-xs: 0.25rem;
-  --vtx5-spacing-sm: 0.5rem;
-  --vtx5-spacing-md: 1rem;
-  --vtx5-spacing-lg: 1.5rem;
-  --vtx5-spacing-xl: 2rem;
-  --vtx5-spacing-2xl: 3rem;
+  --corehub-spacing-xs: 0.25rem;
+  --corehub-spacing-sm: 0.5rem;
+  --corehub-spacing-md: 1rem;
+  --corehub-spacing-lg: 1.5rem;
+  --corehub-spacing-xl: 2rem;
+  --corehub-spacing-2xl: 3rem;
 
   /* Border radius */
-  --vtx5-radius-sm: 0.125rem;
-  --vtx5-radius-md: 0.375rem;
-  --vtx5-radius-lg: 0.5rem;
-  --vtx5-radius-xl: 0.75rem;
-  --vtx5-radius-2xl: 1rem;
-  --vtx5-radius-full: 9999px;
+  --corehub-radius-sm: 0.125rem;
+  --corehub-radius-md: 0.375rem;
+  --corehub-radius-lg: 0.5rem;
+  --corehub-radius-xl: 0.75rem;
+  --corehub-radius-2xl: 1rem;
+  --corehub-radius-full: 9999px;
 
   /* Shadows */
-  --vtx5-shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
-  --vtx5-shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -1px rgb(0 0 0 / 0.06);
-  --vtx5-shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -2px rgb(0 0 0 / 0.05);
-  --vtx5-shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 10px 10px -5px rgb(0 0 0 / 0.04);
+  --corehub-shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --corehub-shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -1px rgb(0 0 0 / 0.06);
+  --corehub-shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -2px rgb(0 0 0 / 0.05);
+  --corehub-shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 10px 10px -5px rgb(0 0 0 / 0.04);
 
   /* Transitions */
-  --vtx5-transition-fast: 150ms ease-in-out;
-  --vtx5-transition-normal: 250ms ease-in-out;
-  --vtx5-transition-slow: 350ms ease-in-out;
+  --corehub-transition-fast: 150ms ease-in-out;
+  --corehub-transition-normal: 250ms ease-in-out;
+  --corehub-transition-slow: 350ms ease-in-out;
 }

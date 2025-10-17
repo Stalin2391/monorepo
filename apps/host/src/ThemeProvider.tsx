@@ -26,42 +26,42 @@ interface ThemeProviderProps {
 // Base Mantine theme that works with our CSS variables
 const baseTheme = createTheme({
   primaryColor: "vtx5Blue",
-  fontFamily: "var(--vtx5-font-family)",
-  fontFamilyMonospace: "var(--vtx5-font-mono)",
+  fontFamily: "var(--corehub-font-family)",
+  fontFamilyMonospace: "var(--corehub-font-mono)",
   colors: {
     vtx5Blue: [
-      "var(--vtx5-blue-50)",
-      "var(--vtx5-blue-100)",
-      "var(--vtx5-blue-200)",
-      "var(--vtx5-blue-300)",
-      "var(--vtx5-blue-400)",
-      "var(--vtx5-blue-500)",
-      "var(--vtx5-blue-600)",
-      "var(--vtx5-blue-700)",
-      "var(--vtx5-blue-800)",
-      "var(--vtx5-blue-900)",
+      "var(--corehub-blue-50)",
+      "var(--corehub-blue-100)",
+      "var(--corehub-blue-200)",
+      "var(--corehub-blue-300)",
+      "var(--corehub-blue-400)",
+      "var(--corehub-blue-500)",
+      "var(--corehub-blue-600)",
+      "var(--corehub-blue-700)",
+      "var(--corehub-blue-800)",
+      "var(--corehub-blue-900)",
     ],
   },
   spacing: {
-    xs: "var(--vtx5-spacing-xs)",
-    sm: "var(--vtx5-spacing-sm)",
-    md: "var(--vtx5-spacing-md)",
-    lg: "var(--vtx5-spacing-lg)",
-    xl: "var(--vtx5-spacing-xl)",
+    xs: "var(--corehub-spacing-xs)",
+    sm: "var(--corehub-spacing-sm)",
+    md: "var(--corehub-spacing-md)",
+    lg: "var(--corehub-spacing-lg)",
+    xl: "var(--corehub-spacing-xl)",
   },
   radius: {
-    xs: "var(--vtx5-radius-sm)",
-    sm: "var(--vtx5-radius-md)",
-    md: "var(--vtx5-radius-lg)",
-    lg: "var(--vtx5-radius-xl)",
-    xl: "var(--vtx5-radius-2xl)",
+    xs: "var(--corehub-radius-sm)",
+    sm: "var(--corehub-radius-md)",
+    md: "var(--corehub-radius-lg)",
+    lg: "var(--corehub-radius-xl)",
+    xl: "var(--corehub-radius-2xl)",
   },
   shadows: {
-    xs: "var(--vtx5-shadow-sm)",
-    sm: "var(--vtx5-shadow-sm)",
-    md: "var(--vtx5-shadow-md)",
-    lg: "var(--vtx5-shadow-lg)",
-    xl: "var(--vtx5-shadow-xl)",
+    xs: "var(--corehub-shadow-sm)",
+    sm: "var(--corehub-shadow-sm)",
+    md: "var(--corehub-shadow-md)",
+    lg: "var(--corehub-shadow-lg)",
+    xl: "var(--corehub-shadow-xl)",
   },
 });
 
@@ -75,7 +75,7 @@ export function ThemeProvider({ children, defaultTheme = "light" }: ThemeProvide
 
   // Load theme preference on mount (can use localStorage, cookies, or user preferences)
   useEffect(() => {
-    const savedTheme = localStorage.getItem("vtx5-theme") as ThemeName;
+    const savedTheme = localStorage.getItem("corehub-theme") as ThemeName;
     if (savedTheme && ["light", "dark", "blue"].includes(savedTheme)) {
       setCurrentTheme(savedTheme);
     }
@@ -84,7 +84,7 @@ export function ThemeProvider({ children, defaultTheme = "light" }: ThemeProvide
   // Save theme preference and apply to DOM
   const setTheme = (theme: ThemeName) => {
     setCurrentTheme(theme);
-    localStorage.setItem("vtx5-theme", theme);
+    localStorage.setItem("corehub-theme", theme);
     document.documentElement.setAttribute("data-theme", theme);
   };
 

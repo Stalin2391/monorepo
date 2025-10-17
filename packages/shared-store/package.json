@@ -1,5 +1,5 @@
 {
-  "name": "@vtx5/shared-store",
+  "name": "@corehub/shared-store",
   "version": "1.0.0",
   "description": "Shared state management using Zustand",
   "main": "dist/index.js",

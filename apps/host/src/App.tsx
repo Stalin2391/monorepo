@@ -1,3 +1,5 @@
+import { WelcomeCard } from "@corehub/shared-components";
+import { useAppStore } from "@corehub/shared-store";
 import {
   AppShell,
   Button,
@@ -8,8 +10,6 @@ import {
   Text,
   Title,
 } from "@mantine/core";
-import { WelcomeCard } from "@vtx5/shared-components";
-import { useAppStore } from "@vtx5/shared-store";
 import React, { Suspense } from "react";
 import { Link, Route, Routes } from "react-router-dom";
 import { ThemeSwitcher } from "./components/ThemeSwitcher";
@@ -34,7 +34,7 @@ export default function App() {
     <AppShell header={{ height: 60 }} navbar={{ width: 300, breakpoint: "sm" }} padding="md">
       <AppShell.Header>
         <Group h="100%" px="md" justify="space-between">
-          <Title order={3}>VTX5 Host Application</Title>
+          <Title order={3}>CoreHub Host Application</Title>
           <Group>
             <Group>
               <Text size="sm">Count: {count}</Text>
@@ -78,7 +78,7 @@ export default function App() {
               path="/"
               element={
                 <Stack>
-                  <WelcomeCard title="Welcome to VTX5 Host" />
+                  <WelcomeCard title="Welcome to CoreHub Host" />
                   <Text>
                     This is the host application in a microfrontend architecture using RSBuild and
                     Module Federation 2.0.

@@ -25,10 +25,10 @@ type Story = StoryObj<typeof meta>;
 
 export const Default: Story = {
   args: {
-    title: "Welcome to VTX5",
+    title: "Welcome to CoreHub",
     subtitle: "Microfrontend Architecture",
     description:
-      "This is a shared component from the VTX5 component library showcasing our design system.",
+      "This is a shared component from the CoreHub component library showcasing our design system.",
   },
 };
 

@@ -1,15 +1,15 @@
 #!/usr/bin/env node
 
 /**
- * VTX5 Project Setup Script
+ * CoreHub Project Setup Script
  *
- * This script sets up the VTX5 monorepo for development
+ * This script sets up the CoreHub monorepo for development
  */
 
 import { execSync } from "child_process";
 import { existsSync } from "fs";
 
-console.log("🚀 Setting up VTX5 Monorepo...\n");
+console.log("🚀 Setting up CoreHub Monorepo...\n");
 
 /**
  * Run command with error handling
@@ -82,7 +82,7 @@ function runValidation() {
  * Show next steps
  */
 function showNextSteps() {
-  console.log("\n🎉 VTX5 Monorepo Setup Complete!\n");
+  console.log("\n🎉 CoreHub Monorepo Setup Complete!\n");
 
   console.log("📚 Next Steps:");
   console.log("");

@@ -1,4 +1,4 @@
-# VTX5 Development Guide
+# CoreHub Development Guide
 
 ## Quick Start
 
@@ -78,7 +78,7 @@ Types: `feat`, `fix`, `docs`, `style`, `refactor`, `test`, `chore`
 
 ```javascript
 // In any microfrontend
-import { useAppStore } from '@vtx5/shared-store';
+import { useAppStore } from '@corehub/shared-store';
 
 const { count, increment, user } = useAppStore();
 ```
@@ -87,7 +87,7 @@ const { count, increment, user } = useAppStore();
 
 ```javascript
 // Use shared components
-import { WelcomeCard, CustomButton } from '@vtx5/shared-components';
+import { WelcomeCard, CustomButton } from '@corehub/shared-components';
 
 <WelcomeCard title="Hello" variant="gradient" />
 <CustomButton variant="success" onClick={handleClick}>

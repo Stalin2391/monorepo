@@ -1,5 +1,5 @@
 {
-  "name": "@vtx5/remote1",
+  "name": "@corehub/remote1",
   "version": "1.0.0",
   "description": "Remote microfrontend application",
   "private": true,
@@ -15,8 +15,8 @@
     "@mantine/core": "^7.12.2",
     "@mantine/hooks": "^7.12.2",
     "@mantine/notifications": "^7.12.2",
-    "@vtx5/shared-components": "workspace:*",
-    "@vtx5/shared-store": "workspace:*",
+    "@corehub/shared-components": "workspace:*",
+    "@corehub/shared-store": "workspace:*",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-router-dom": "^6.26.1",

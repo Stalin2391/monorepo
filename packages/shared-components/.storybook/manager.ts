@@ -5,10 +5,10 @@ const vtx5Theme = create({
   base: "light",
 
   // Brand
-  brandTitle: "VTX5 Components",
+  brandTitle: "CoreHub Components",
   brandUrl: "/",
   brandTarget: "_self",
-  brandImage: "./vtx5-logo.svg",
+  brandImage: "./corehub-logo.svg",
 
   // Colors
   colorPrimary: "#228be6",

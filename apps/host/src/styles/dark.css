@@ -1,43 +1,43 @@
 /* Dark Theme */
 [data-theme="dark"] {
   /* Background colors */
-  --vtx5-bg-primary: var(--vtx5-gray-900);
-  --vtx5-bg-secondary: var(--vtx5-gray-800);
-  --vtx5-bg-tertiary: var(--vtx5-gray-700);
-  --vtx5-bg-hover: var(--vtx5-gray-800);
-  --vtx5-bg-active: var(--vtx5-gray-700);
+  --corehub-bg-primary: var(--corehub-gray-900);
+  --corehub-bg-secondary: var(--corehub-gray-800);
+  --corehub-bg-tertiary: var(--corehub-gray-700);
+  --corehub-bg-hover: var(--corehub-gray-800);
+  --corehub-bg-active: var(--corehub-gray-700);
 
   /* Text colors */
-  --vtx5-text-primary: var(--vtx5-gray-100);
-  --vtx5-text-secondary: var(--vtx5-gray-300);
-  --vtx5-text-tertiary: var(--vtx5-gray-400);
-  --vtx5-text-disabled: var(--vtx5-gray-600);
-  --vtx5-text-inverse: var(--vtx5-gray-900);
+  --corehub-text-primary: var(--corehub-gray-100);
+  --corehub-text-secondary: var(--corehub-gray-300);
+  --corehub-text-tertiary: var(--corehub-gray-400);
+  --corehub-text-disabled: var(--corehub-gray-600);
+  --corehub-text-inverse: var(--corehub-gray-900);
 
   /* Border colors */
-  --vtx5-border-primary: var(--vtx5-gray-700);
-  --vtx5-border-secondary: var(--vtx5-gray-600);
-  --vtx5-border-focus: var(--vtx5-blue-400);
+  --corehub-border-primary: var(--corehub-gray-700);
+  --corehub-border-secondary: var(--corehub-gray-600);
+  --corehub-border-focus: var(--corehub-blue-400);
 
   /* Primary brand colors - adjusted for dark theme */
-  --vtx5-primary: var(--vtx5-blue-500);
-  --vtx5-primary-hover: var(--vtx5-blue-400);
-  --vtx5-primary-active: var(--vtx5-blue-300);
-  --vtx5-primary-light: var(--vtx5-blue-900);
-  --vtx5-primary-light-hover: var(--vtx5-blue-800);
+  --corehub-primary: var(--corehub-blue-500);
+  --corehub-primary-hover: var(--corehub-blue-400);
+  --corehub-primary-active: var(--corehub-blue-300);
+  --corehub-primary-light: var(--corehub-blue-900);
+  --corehub-primary-light-hover: var(--corehub-blue-800);
 
   /* Component specific */
-  --vtx5-card-bg: var(--vtx5-gray-800);
-  --vtx5-card-border: var(--vtx5-gray-700);
-  --vtx5-input-bg: var(--vtx5-gray-800);
-  --vtx5-input-border: var(--vtx5-gray-600);
-  --vtx5-button-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.3);
+  --corehub-card-bg: var(--corehub-gray-800);
+  --corehub-card-border: var(--corehub-gray-700);
+  --corehub-input-bg: var(--corehub-gray-800);
+  --corehub-input-border: var(--corehub-gray-600);
+  --corehub-button-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.3);
 
   /* Status colors - adjusted for dark theme */
-  --vtx5-success: var(--vtx5-success-400);
-  --vtx5-success-bg: var(--vtx5-success-900);
-  --vtx5-error: var(--vtx5-error-400);
-  --vtx5-error-bg: var(--vtx5-error-900);
-  --vtx5-warning: var(--vtx5-warning-400);
-  --vtx5-warning-bg: var(--vtx5-warning-900);
+  --corehub-success: var(--corehub-success-400);
+  --corehub-success-bg: var(--corehub-success-900);
+  --corehub-error: var(--corehub-error-400);
+  --corehub-error-bg: var(--corehub-error-900);
+  --corehub-warning: var(--corehub-warning-400);
+  --corehub-warning-bg: var(--corehub-warning-900);
 }

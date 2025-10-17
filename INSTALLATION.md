@@ -1,4 +1,4 @@
-# VTX5 Installation & Troubleshooting Guide
+# CoreHub Installation & Troubleshooting Guide
 
 ## 🚀 Quick Installation
 
@@ -16,7 +16,7 @@
 2. **Clone and setup:**
    ```bash
    git clone <repository-url>
-   cd vtx5-new
+   cd corehub-new
    pnpm run setup
    ```
 

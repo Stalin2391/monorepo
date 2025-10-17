@@ -7,16 +7,16 @@ export function CSSThemeDemo() {
   const { currentTheme } = useTheme();
 
   return (
-    <div style={{ padding: "var(--vtx5-spacing-xl)" }}>
-      <Stack gap="var(--vtx5-spacing-lg)">
+    <div style={{ padding: "var(--corehub-spacing-xl)" }}>
+      <Stack gap="var(--corehub-spacing-lg)">
         {/* Header */}
         <Paper
           style={{
-            padding: "var(--vtx5-spacing-xl)",
-            backgroundColor: "var(--vtx5-card-bg)",
-            border: "1px solid var(--vtx5-card-border)",
-            borderRadius: "var(--vtx5-radius-lg)",
-            boxShadow: "var(--vtx5-shadow-md)",
+            padding: "var(--corehub-spacing-xl)",
+            backgroundColor: "var(--corehub-card-bg)",
+            border: "1px solid var(--corehub-card-border)",
+            borderRadius: "var(--corehub-radius-lg)",
+            boxShadow: "var(--corehub-shadow-md)",
           }}
         >
           <Group justify="space-between" align="center">
@@ -24,15 +24,15 @@ export function CSSThemeDemo() {
               <Title
                 order={1}
                 style={{
-                  color: "var(--vtx5-text-primary)",
-                  marginBottom: "var(--vtx5-spacing-sm)",
+                  color: "var(--corehub-text-primary)",
+                  marginBottom: "var(--corehub-spacing-sm)",
                 }}
               >
                 CSS Variables Theme System
               </Title>
               <Text
                 style={{
-                  color: "var(--vtx5-text-secondary)",
+                  color: "var(--corehub-text-secondary)",
                   fontSize: "1.1rem",
                 }}
               >
@@ -46,27 +46,30 @@ export function CSSThemeDemo() {
         {/* Current Theme Info */}
         <Card
           style={{
-            backgroundColor: "var(--vtx5-primary-light)",
-            border: "1px solid var(--vtx5-border-primary)",
-            borderRadius: "var(--vtx5-radius-lg)",
+            backgroundColor: "var(--corehub-primary-light)",
+            border: "1px solid var(--corehub-border-primary)",
+            borderRadius: "var(--corehub-radius-lg)",
           }}
         >
           <Group justify="space-between">
             <div>
               <Title
                 order={3}
-                style={{ color: "var(--vtx5-primary)", marginBottom: "var(--vtx5-spacing-xs)" }}
+                style={{
+                  color: "var(--corehub-primary)",
+                  marginBottom: "var(--corehub-spacing-xs)",
+                }}
               >
                 Active Theme: {currentTheme}
               </Title>
-              <Text style={{ color: "var(--vtx5-text-secondary)" }}>
+              <Text style={{ color: "var(--corehub-text-secondary)" }}>
                 Colors and styles are dynamically applied using CSS custom properties
               </Text>
             </div>
             <Badge
               style={{
-                backgroundColor: "var(--vtx5-primary)",
-                color: "var(--vtx5-text-inverse)",
+                backgroundColor: "var(--corehub-primary)",
+                color: "var(--corehub-text-inverse)",
               }}
             >
               data-theme="{currentTheme}"
@@ -79,65 +82,77 @@ export function CSSThemeDemo() {
           style={{
             display: "grid",
             gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))",
-            gap: "var(--vtx5-spacing-lg)",
+            gap: "var(--corehub-spacing-lg)",
           }}
         >
           {/* Background Colors Card */}
           <Card
             style={{
-              backgroundColor: "var(--vtx5-card-bg)",
-              border: "1px solid var(--vtx5-card-border)",
-              borderRadius: "var(--vtx5-radius-lg)",
-              padding: "var(--vtx5-spacing-lg)",
+              backgroundColor: "var(--corehub-card-bg)",
+              border: "1px solid var(--corehub-card-border)",
+              borderRadius: "var(--corehub-radius-lg)",
+              padding: "var(--corehub-spacing-lg)",
             }}
           >
             <Title
               order={4}
-              style={{ color: "var(--vtx5-text-primary)", marginBottom: "var(--vtx5-spacing-md)" }}
+              style={{
+                color: "var(--corehub-text-primary)",
+                marginBottom: "var(--corehub-spacing-md)",
+              }}
             >
               Background Variables
             </Title>
-            <Stack gap="var(--vtx5-spacing-sm)">
+            <Stack gap="var(--corehub-spacing-sm)">
               <div
                 style={{
-                  padding: "var(--vtx5-spacing-md)",
-                  backgroundColor: "var(--vtx5-bg-primary)",
-                  border: "1px solid var(--vtx5-border-primary)",
-                  borderRadius: "var(--vtx5-radius-md)",
+                  padding: "var(--corehub-spacing-md)",
+                  backgroundColor: "var(--corehub-bg-primary)",
+                  border: "1px solid var(--corehub-border-primary)",
+                  borderRadius: "var(--corehub-radius-md)",
                 }}
               >
                 <Text
-                  style={{ color: "var(--vtx5-text-primary)", fontFamily: "var(--vtx5-font-mono)" }}
+                  style={{
+                    color: "var(--corehub-text-primary)",
+                    fontFamily: "var(--corehub-font-mono)",
+                  }}
                 >
-                  --vtx5-bg-primary
+                  --corehub-bg-primary
                 </Text>
               </div>
               <div
                 style={{
-                  padding: "var(--vtx5-spacing-md)",
-                  backgroundColor: "var(--vtx5-bg-secondary)",
-                  border: "1px solid var(--vtx5-border-primary)",
-                  borderRadius: "var(--vtx5-radius-md)",
+                  padding: "var(--corehub-spacing-md)",
+                  backgroundColor: "var(--corehub-bg-secondary)",
+                  border: "1px solid var(--corehub-border-primary)",
+                  borderRadius: "var(--corehub-radius-md)",
                 }}
               >
                 <Text
-                  style={{ color: "var(--vtx5-text-primary)", fontFamily: "var(--vtx5-font-mono)" }}
+                  style={{
+                    color: "var(--corehub-text-primary)",
+                    fontFamily: "var(--corehub-font-mono)",
+                  }}
                 >
-                  --vtx5-bg-secondary
+                  --corehub-bg-secondary
                 </Text>
               </div>
               <div
                 style={{
-                  padding: "var(--vtx5-spacing-md)",
-                  backgroundColor: "var(--vtx5-bg-tertiary)",
-                  border: "1px solid var(--vtx5-border-primary)",
-                  borderRadius: "var(--vtx5-radius-md)",
+                  padding: "var(--corehub-spacing-md)",
+                  backgroundColor: "var(--corehub-bg-tertiary)",
+                  border: "1px solid var(--corehub-border-primary)",
+                  borderRadius: "var(--corehub-radius-md)",
                 }}
               >
                 <Text
-                  style={{ color: "var(--vtx5-text-primary)", fontFamily: "var(--vtx5-font-mono)" }}
+                  style={{
+                    color: "var(--corehub-text-primary)",
+                    fontFamily: "var(--corehub-font-mono)",
+                  }}
                 >
-                  --vtx5-bg-tertiary
+                  --corehub-bg-tertiary
                 </Text>
               </div>
             </Stack>
@@ -146,36 +161,39 @@ export function CSSThemeDemo() {
           {/* Text Colors Card */}
           <Card
             style={{
-              backgroundColor: "var(--vtx5-card-bg)",
-              border: "1px solid var(--vtx5-card-border)",
-              borderRadius: "var(--vtx5-radius-lg)",
-              padding: "var(--vtx5-spacing-lg)",
+              backgroundColor: "var(--corehub-card-bg)",
+              border: "1px solid var(--corehub-card-border)",
+              borderRadius: "var(--corehub-radius-lg)",
+              padding: "var(--corehub-spacing-lg)",
             }}
           >
             <Title
               order={4}
-              style={{ color: "var(--vtx5-text-primary)", marginBottom: "var(--vtx5-spacing-md)" }}
+              style={{
+                color: "var(--corehub-text-primary)",
+                marginBottom: "var(--corehub-spacing-md)",
+              }}
             >
               Text Variables
             </Title>
-            <Stack gap="var(--vtx5-spacing-sm)">
+            <Stack gap="var(--corehub-spacing-sm)">
               <Text
                 style={{
-                  color: "var(--vtx5-text-primary)",
+                  color: "var(--corehub-text-primary)",
                   fontSize: "1.1rem",
                   fontWeight: 600,
                 }}
               >
-                Primary Text (--vtx5-text-primary)
+                Primary Text (--corehub-text-primary)
               </Text>
-              <Text style={{ color: "var(--vtx5-text-secondary)" }}>
-                Secondary Text (--vtx5-text-secondary)
+              <Text style={{ color: "var(--corehub-text-secondary)" }}>
+                Secondary Text (--corehub-text-secondary)
               </Text>
-              <Text style={{ color: "var(--vtx5-text-tertiary)" }}>
-                Tertiary Text (--vtx5-text-tertiary)
+              <Text style={{ color: "var(--corehub-text-tertiary)" }}>
+                Tertiary Text (--corehub-text-tertiary)
               </Text>
-              <Text style={{ color: "var(--vtx5-text-disabled)" }}>
-                Disabled Text (--vtx5-text-disabled)
+              <Text style={{ color: "var(--corehub-text-disabled)" }}>
+                Disabled Text (--corehub-text-disabled)
               </Text>
             </Stack>
           </Card>
@@ -183,45 +201,48 @@ export function CSSThemeDemo() {
           {/* Brand Colors Card */}
           <Card
             style={{
-              backgroundColor: "var(--vtx5-card-bg)",
-              border: "1px solid var(--vtx5-card-border)",
-              borderRadius: "var(--vtx5-radius-lg)",
-              padding: "var(--vtx5-spacing-lg)",
+              backgroundColor: "var(--corehub-card-bg)",
+              border: "1px solid var(--corehub-card-border)",
+              borderRadius: "var(--corehub-radius-lg)",
+              padding: "var(--corehub-spacing-lg)",
             }}
           >
             <Title
               order={4}
-              style={{ color: "var(--vtx5-text-primary)", marginBottom: "var(--vtx5-spacing-md)" }}
+              style={{
+                color: "var(--corehub-text-primary)",
+                marginBottom: "var(--corehub-spacing-md)",
+              }}
             >
               Brand Variables
             </Title>
-            <Stack gap="var(--vtx5-spacing-sm)">
+            <Stack gap="var(--corehub-spacing-sm)">
               <Button
                 style={{
-                  backgroundColor: "var(--vtx5-primary)",
-                  color: "var(--vtx5-text-inverse)",
+                  backgroundColor: "var(--corehub-primary)",
+                  color: "var(--corehub-text-inverse)",
                   border: "none",
-                  borderRadius: "var(--vtx5-radius-md)",
-                  padding: "var(--vtx5-spacing-sm) var(--vtx5-spacing-md)",
+                  borderRadius: "var(--corehub-radius-md)",
+                  padding: "var(--corehub-spacing-sm) var(--corehub-spacing-md)",
                   cursor: "pointer",
-                  transition: "var(--vtx5-transition-fast)",
+                  transition: "var(--corehub-transition-fast)",
                 }}
                 onMouseOver={(e) => {
-                  e.currentTarget.style.backgroundColor = "var(--vtx5-primary-hover)";
+                  e.currentTarget.style.backgroundColor = "var(--corehub-primary-hover)";
                 }}
                 onMouseOut={(e) => {
-                  e.currentTarget.style.backgroundColor = "var(--vtx5-primary)";
+                  e.currentTarget.style.backgroundColor = "var(--corehub-primary)";
                 }}
               >
                 Primary Button
               </Button>
               <div
                 style={{
-                  padding: "var(--vtx5-spacing-md)",
-                  backgroundColor: "var(--vtx5-primary-light)",
-                  border: "1px solid var(--vtx5-primary)",
-                  borderRadius: "var(--vtx5-radius-md)",
-                  color: "var(--vtx5-primary)",
+                  padding: "var(--corehub-spacing-md)",
+                  backgroundColor: "var(--corehub-primary-light)",
+                  border: "1px solid var(--corehub-primary)",
+                  borderRadius: "var(--corehub-radius-md)",
+                  color: "var(--corehub-primary)",
                 }}
               >
                 Primary Light Background
@@ -232,51 +253,54 @@ export function CSSThemeDemo() {
           {/* Status Colors Card */}
           <Card
             style={{
-              backgroundColor: "var(--vtx5-card-bg)",
-              border: "1px solid var(--vtx5-card-border)",
-              borderRadius: "var(--vtx5-radius-lg)",
-              padding: "var(--vtx5-spacing-lg)",
+              backgroundColor: "var(--corehub-card-bg)",
+              border: "1px solid var(--corehub-card-border)",
+              borderRadius: "var(--corehub-radius-lg)",
+              padding: "var(--corehub-spacing-lg)",
             }}
           >
             <Title
               order={4}
-              style={{ color: "var(--vtx5-text-primary)", marginBottom: "var(--vtx5-spacing-md)" }}
+              style={{
+                color: "var(--corehub-text-primary)",
+                marginBottom: "var(--corehub-spacing-md)",
+              }}
             >
               Status Variables
             </Title>
-            <Stack gap="var(--vtx5-spacing-sm)">
+            <Stack gap="var(--corehub-spacing-sm)">
               <div
                 style={{
-                  padding: "var(--vtx5-spacing-sm) var(--vtx5-spacing-md)",
-                  backgroundColor: "var(--vtx5-success-bg)",
-                  color: "var(--vtx5-success)",
-                  borderRadius: "var(--vtx5-radius-md)",
-                  border: "1px solid var(--vtx5-success)",
+                  padding: "var(--corehub-spacing-sm) var(--corehub-spacing-md)",
+                  backgroundColor: "var(--corehub-success-bg)",
+                  color: "var(--corehub-success)",
+                  borderRadius: "var(--corehub-radius-md)",
+                  border: "1px solid var(--corehub-success)",
                 }}
               >
-                Success (--vtx5-success)
+                Success (--corehub-success)
               </div>
               <div
                 style={{
-                  padding: "var(--vtx5-spacing-sm) var(--vtx5-spacing-md)",
-                  backgroundColor: "var(--vtx5-error-bg)",
-                  color: "var(--vtx5-error)",
-                  borderRadius: "var(--vtx5-radius-md)",
-                  border: "1px solid var(--vtx5-error)",
+                  padding: "var(--corehub-spacing-sm) var(--corehub-spacing-md)",
+                  backgroundColor: "var(--corehub-error-bg)",
+                  color: "var(--corehub-error)",
+                  borderRadius: "var(--corehub-radius-md)",
+                  border: "1px solid var(--corehub-error)",
                 }}
               >
-                Error (--vtx5-error)
+                Error (--corehub-error)
               </div>
               <div
                 style={{
-                  padding: "var(--vtx5-spacing-sm) var(--vtx5-spacing-md)",
-                  backgroundColor: "var(--vtx5-warning-bg)",
-                  color: "var(--vtx5-warning)",
-                  borderRadius: "var(--vtx5-radius-md)",
-                  border: "1px solid var(--vtx5-warning)",
+                  padding: "var(--corehub-spacing-sm) var(--corehub-spacing-md)",
+                  backgroundColor: "var(--corehub-warning-bg)",
+                  color: "var(--corehub-warning)",
+                  borderRadius: "var(--corehub-radius-md)",
+                  border: "1px solid var(--corehub-warning)",
                 }}
               >
-                Warning (--vtx5-warning)
+                Warning (--corehub-warning)
               </div>
             </Stack>
           </Card>
@@ -285,45 +309,48 @@ export function CSSThemeDemo() {
         {/* Usage Example */}
         <Paper
           style={{
-            padding: "var(--vtx5-spacing-xl)",
-            backgroundColor: "var(--vtx5-bg-secondary)",
-            border: "1px solid var(--vtx5-border-primary)",
-            borderRadius: "var(--vtx5-radius-lg)",
+            padding: "var(--corehub-spacing-xl)",
+            backgroundColor: "var(--corehub-bg-secondary)",
+            border: "1px solid var(--corehub-border-primary)",
+            borderRadius: "var(--corehub-radius-lg)",
           }}
         >
           <Title
             order={3}
-            style={{ color: "var(--vtx5-text-primary)", marginBottom: "var(--vtx5-spacing-md)" }}
+            style={{
+              color: "var(--corehub-text-primary)",
+              marginBottom: "var(--corehub-spacing-md)",
+            }}
           >
             How to Use CSS Variables
           </Title>
           <div
             style={{
-              backgroundColor: "var(--vtx5-card-bg)",
-              border: "1px solid var(--vtx5-border-secondary)",
-              borderRadius: "var(--vtx5-radius-md)",
-              padding: "var(--vtx5-spacing-lg)",
-              fontFamily: "var(--vtx5-font-mono)",
+              backgroundColor: "var(--corehub-card-bg)",
+              border: "1px solid var(--corehub-border-secondary)",
+              borderRadius: "var(--corehub-radius-md)",
+              padding: "var(--corehub-spacing-lg)",
+              fontFamily: "var(--corehub-font-mono)",
               fontSize: "0.9rem",
             }}
           >
             <Text
               style={{
-                color: "var(--vtx5-text-secondary)",
-                marginBottom: "var(--vtx5-spacing-sm)",
+                color: "var(--corehub-text-secondary)",
+                marginBottom: "var(--corehub-spacing-sm)",
               }}
             >
               CSS Example:
             </Text>
-            <div style={{ color: "var(--vtx5-text-primary)" }}>
+            <div style={{ color: "var(--corehub-text-primary)" }}>
               {`/* Use CSS variables directly in your styles */
 .my-component {
-  background-color: var(--vtx5-bg-primary);
-  color: var(--vtx5-text-primary);
-  border: 1px solid var(--vtx5-border-primary);
-  border-radius: var(--vtx5-radius-md);
-  padding: var(--vtx5-spacing-md);
-  box-shadow: var(--vtx5-shadow-sm);
+  background-color: var(--corehub-bg-primary);
+  color: var(--corehub-text-primary);
+  border: 1px solid var(--corehub-border-primary);
+  border-radius: var(--corehub-radius-md);
+  padding: var(--corehub-spacing-md);
+  box-shadow: var(--corehub-shadow-sm);
 }
 
 /* Variables automatically update based on data-theme */

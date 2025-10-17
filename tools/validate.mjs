@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 
 /**
- * VTX5 Project Validation Script
+ * CoreHub Project Validation Script
  *
  * This script validates the monorepo setup and ensures all components
  * are correctly configured and working.
@@ -280,7 +280,7 @@ class ProjectValidator {
    * Run all validations
    */
   async validate() {
-    console.log("🔍 Running VTX5 Project Validation...\n");
+    console.log("🔍 Running CoreHub Project Validation...\n");
 
     this.validateProjectStructure();
     this.validateWorkspaceConfig();
@@ -317,7 +317,7 @@ class ProjectValidator {
     }
 
     if (successCount === totalCount) {
-      console.log("🎉 All validations passed! Your VTX5 monorepo is ready for development.");
+      console.log("🎉 All validations passed! Your CoreHub monorepo is ready for development.");
     } else {
       console.log("⚠️  Some validations failed. Please address the issues above.");
       process.exit(1);

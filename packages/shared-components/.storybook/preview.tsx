@@ -15,7 +15,7 @@ const preview: Preview = {
     docs: {
       theme: {
         base: "light",
-        brandTitle: "VTX5 Component Library",
+        brandTitle: "CoreHub Component Library",
       },
     },
   },

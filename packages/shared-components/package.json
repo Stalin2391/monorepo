@@ -1,5 +1,5 @@
 {
-  "name": "@vtx5/shared-components",
+  "name": "@corehub/shared-components",
   "version": "1.0.0",
   "description": "Shared component library with Mantine UI",
   "main": "dist/index.js",

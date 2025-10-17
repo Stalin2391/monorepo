@@ -42,7 +42,7 @@ export default defineConfig({
   },
   html: {
     template: "./public/index.html",
-    title: "VTX5 Host Application",
+    title: "CoreHub Host Application",
   },
   source: {
     entry: {

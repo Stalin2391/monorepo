@@ -12,7 +12,7 @@ export interface WelcomeCardProps {
 export function WelcomeCard({
   title = "Welcome!",
   subtitle,
-  description = "This is a shared component from the VTX5 component library.",
+  description = "This is a shared component from the CoreHub component library.",
   variant = "default",
   size = "md",
 }: WelcomeCardProps) {
@@ -57,7 +57,7 @@ export function WelcomeCard({
             variant={variant === "gradient" ? "white" : "light"}
             size={size === "lg" ? "lg" : "sm"}
           >
-            VTX5
+            CoreHub
           </Badge>
         </Group>
 

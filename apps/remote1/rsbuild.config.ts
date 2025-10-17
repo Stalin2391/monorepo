@@ -44,7 +44,7 @@ export default defineConfig({
   },
   html: {
     template: "./public/index.html",
-    title: "VTX5 Remote 1 Application",
+    title: "CoreHub Remote 1 Application",
   },
   source: {
     entry: {

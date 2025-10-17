@@ -1,5 +1,5 @@
 {
-  "name": "vtx5-monorepo",
+  "name": "corehub-monorepo",
   "version": "1.0.0",
   "description": "Microfrontend monorepo with RSBuild, Biome, Mantine, and more",
   "private": true,

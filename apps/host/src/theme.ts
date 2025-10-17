@@ -1,6 +1,6 @@
 import { type MantineColorsTuple, createTheme } from "@mantine/core";
 
-// Custom VTX5 Blue color palette
+// Custom CoreHub Blue color palette
 const vtx5Blue: MantineColorsTuple = [
   "#e7f5ff",
   "#d0ebff",
@@ -107,7 +107,7 @@ export const darkTheme = createTheme({
   },
 });
 
-// Blue Theme (VTX5 Brand Theme)
+// Blue Theme (CoreHub Brand Theme)
 export const blueTheme = createTheme({
   ...baseThemeConfig,
   primaryColor: "vtx5Blue",

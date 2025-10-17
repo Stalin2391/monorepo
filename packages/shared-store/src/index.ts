@@ -84,7 +84,7 @@ export const useAppStore = create<AppStore>()(
       clearNotifications: () => set({ notifications: [] }, false, "clearNotifications"),
     }),
     {
-      name: "vtx5-store",
+      name: "corehub-store",
     }
   )
 );

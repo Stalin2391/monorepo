@@ -1,6 +1,6 @@
+import { WelcomeCard } from "@corehub/shared-components";
+import { useAppStore } from "@corehub/shared-store";
 import { Card, Group, Stack, Text, Title } from "@mantine/core";
-import { WelcomeCard } from "@vtx5/shared-components";
-import { useAppStore } from "@vtx5/shared-store";
 import React from "react";
 import RemoteButton from "./components/RemoteButton";
 

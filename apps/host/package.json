@@ -1,5 +1,5 @@
 {
-  "name": "@vtx5/host",
+  "name": "@corehub/host",
   "version": "1.0.0",
   "description": "Host application for microfrontend architecture",
   "private": true,
@@ -17,8 +17,8 @@
     "@mantine/notifications": "^7.12.2",
     "@mantine/spotlight": "^7.12.2",
     "@tabler/icons-react": "^3.35.0",
-    "@vtx5/shared-components": "workspace:*",
-    "@vtx5/shared-store": "workspace:*",
+    "@corehub/shared-components": "workspace:*",
+    "@corehub/shared-store": "workspace:*",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-router-dom": "^6.26.1",

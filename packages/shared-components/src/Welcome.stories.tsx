@@ -5,7 +5,7 @@ const Welcome = () => (
   <Stack gap="xl" style={{ maxWidth: 600, margin: "0 auto", padding: "2rem" }}>
     <div style={{ textAlign: "center" }}>
       <svg width="120" height="40" viewBox="0 0 120 40" style={{ marginBottom: "1rem" }}>
-        <title>VTX5 Logo</title>
+        <title>CoreHub Logo</title>
         <defs>
           <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
             <stop offset="0%" style={{ stopColor: "#228BE6", stopOpacity: 1 }} />
@@ -47,7 +47,7 @@ const Welcome = () => (
       </svg>
 
       <Title order={1} c="blue" mb="xs">
-        VTX5 Component Library
+        CoreHub Component Library
       </Title>
 
       <Text size="lg" c="dimmed" mb="xl">
@@ -74,9 +74,9 @@ const Welcome = () => (
       <Stack gap="md">
         <Title order={3}>📚 What's in this Storybook?</Title>
         <Text>
-          This component library contains reusable UI components designed for the VTX5 microfrontend
-          ecosystem. Each component is built with Mantine UI and follows our design system
-          guidelines.
+          This component library contains reusable UI components designed for the CoreHub
+          microfrontend ecosystem. Each component is built with Mantine UI and follows our design
+          system guidelines.
         </Text>
 
         <Group gap="xs">
@@ -106,7 +106,7 @@ const Welcome = () => (
 );
 
 const meta: Meta<typeof Welcome> = {
-  title: "VTX5/Welcome",
+  title: "CoreHub/Welcome",
   component: Welcome,
   parameters: {
     layout: "fullscreen",

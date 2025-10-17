@@ -23,7 +23,7 @@ export function ThemeSwitcher({ variant = "menu", size = "sm" }: ThemeSwitcherPr
       color: "blue",
     },
     blue: {
-      label: "VTX5 Blue",
+      label: "CoreHub Blue",
       icon: IconDroplet,
       color: "vtx5Blue",
     },
